@@ -1,0 +1,13 @@
+.skillreport{margin-top:20px;padding-top:16px;border-top:1px solid #293249}
+.skillreport h3{margin:18px 0 8px}
+.chatlog{display:grid;gap:10px;max-height:360px;overflow:auto;margin:18px 0;padding:14px;background:#0c1321;border:1px solid #293249;border-radius:10px}
+.chatlog>p{padding:10px 0}
+.chatmessage{max-width:85%;padding:11px 14px;border-radius:12px;background:#1b263b}
+.chatmessage.user{justify-self:end;background:#29234c}
+.chatmessage small{color:#a995ff;font-size:10px;font-weight:700}
+.chatmessage p{margin:5px 0 0;color:#e3e8f5;white-space:pre-wrap;line-height:1.5}
+.chatform{display:flex;align-items:flex-end;gap:10px}
+.chatform textarea{min-height:60px;margin:0}
+.chatform .primary{flex-shrink:0}
+.primary:disabled{opacity:.55;cursor:not-allowed}
+@media(max-width:620px){.chatform{align-items:stretch;flex-direction:column}.chatmessage{max-width:95%}}
