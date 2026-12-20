@@ -1,7 +1,7 @@
 import React,{useEffect,useState} from 'react';
 import {LayoutDashboard,BriefcaseBusiness,FileText,Target,GraduationCap,MessageSquare,ClipboardList,Search,Upload,RefreshCw,Sparkles,Plus} from 'lucide-react';
 import './features.css';
-const API=import.meta.env.VITE_API_URL||'http://127.0.0.1:8000/api';
+const API=import.meta.env.VITE_API_URL||'/api';
 async function call(path,options={}){const r=await fetch(`${API}${path}`,options);const d=await r.json();if(!r.ok)throw new Error(d.error||'Request failed');return d}
 const nav=[['Overview',LayoutDashboard],['Find jobs',BriefcaseBusiness],['Resume AI',FileText],['Job matching',Target],['Skill gap analysis',Target],['Learning plan',GraduationCap],['Interview coach',MessageSquare],['Career chat',MessageSquare],['Applications',ClipboardList]];
 export default function App(){

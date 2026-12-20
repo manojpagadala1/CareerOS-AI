@@ -37,6 +37,15 @@ npm run dev
 ```
 Frontend: http://localhost:5173
 
+## Deploy to Vercel
+This repository uses Vercel Services to route the frontend and Django API through one deployment. Add a Neon PostgreSQL integration to the Vercel project and set `DATABASE_URL` and a strong `SECRET_KEY` in Vercel's encrypted environment variables. The backend build runs migrations and seeds fictional demo jobs. The frontend calls `/api` on the same deployment.
+
+Deploy from the repository root with the Vercel CLI:
+```powershell
+npx vercel
+npx vercel --prod
+```
+
 ## Included API routes
 - `GET/POST /api/jobs/`
 - `POST /api/resumes/analyze/`
